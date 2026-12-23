@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "pre_run_command": [
+      {
+        "name": "destructive-command-guard",
+        "script": "./.windsurf/hooks/destructive-command-guard.py",
+        "enabled": true
+      }
+    ]
+  }
+}
