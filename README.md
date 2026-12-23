@@ -245,8 +245,8 @@ Suppose you want to add **idempotency-key support to `POST /v1/payments`** in an
 
 ## About the Maintainer
 
-- **Maintainer:** `[Your Name]` (`[GitHub Handle]`)
-- **Why I built this:** `[Why I built this]`
+- **Maintainer:** Ujjwal Sinha ([@iamujjwalsinha](https://github.com/iamujjwalsinha))
+- **Why I built this:** I wanted AI coding tools to work the way senior engineers actually ship software: clarify first, keep diffs small, prove every change with real test output, and work across whichever agent or IDE a team uses without locking into a bloated framework.
 
 ---
 
